@@ -9,7 +9,7 @@ According to our protocol (see Figure), an experiment consists of several curren
 * a training set injection used for GIF model parameter extraction
 * several test set (frozen-noise) injections used to assess the model performance
 
-![](https://github.com/pozzorin/GIFToolbox/blob/master/exp_protocol.png)
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/exp_protocol.png)
 
 _Figure: schematic representation of the experimental protocol. AEC stands for Active Electrode Compensation, a computational methods introduced by Brette et. al. 2008 and Badel et al. 2009 for data preprocessing . Md* is a spike-train similarity measure introduced by Naud et al. 2011 and used to quantify  the model's ability in predicting the neuronal response to a set of test set injections. Further details on this experimental protocols can be found in the original manuscript._
 
