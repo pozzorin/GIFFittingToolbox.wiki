@@ -15,7 +15,7 @@ The variable myExp.dt is the inverse of the experimental sampling frequency.
 
 According to Equation 11 (Pozzorini et al. 2015), the optimal linear filter is expanded in rectangular basis functions. Use the function myAEC.K_opt.setMetaParameters() to define these basis functions: 
 
-`    myAEC.K_opt.setMetaParameters(length=150.0, binsize_lb=myExp.dt, binsize_ub=2.0, slope=30.0, clamp_period=1.0)`
+    myAEC.K_opt.setMetaParameters(length=150.0, binsize_lb=myExp.dt, binsize_ub=2.0, slope=30.0, clamp_period=1.0)
 
 The parameter length defines, in ms, the total duration of the filter. The width of the rectangular basis functions increases from binsize_lb to binsize_ub, also in ms. The parameter slope determines the speed at which the width increases. During the first clamp_period ms, the width of the basis functions is artificially clamped to binsize_lb.
 
