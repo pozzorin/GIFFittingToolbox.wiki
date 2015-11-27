@@ -28,7 +28,7 @@ During the first execution, some files will be compiled (ignore the warnings).
 To write a new script, follow this simple 4-step procedure:
 
 * [Step 1: Load experimental data](https://github.com/pozzorin/GIFFittingToolbox/wiki/Load-experimental-data)
-* Step 2: Perform Active Electrode Compensation (data preprocessing)
+* [Step 2: Perform Active Electrode Compensation (data preprocessing)]
 * Step 3: Fit a GIF model to the data
 * Step 4: Evaluate the GIF model performance
  
