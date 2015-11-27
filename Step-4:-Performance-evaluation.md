@@ -18,7 +18,7 @@ For that, use the following function:
 
     myPrediction.plotRaster(delta=1000.0) 
 
-![](https://github.com/pozzorin/GIFFittingToolbox/wiki)
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/psth.png)
 
 The parameter delta defines (in ms) the size of a rectangular sliding window used to compute the experimental and the predicted PSTH (see Figure, bottom panel).
 
