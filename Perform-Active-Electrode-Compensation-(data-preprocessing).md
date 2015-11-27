@@ -1,15 +1,15 @@
 Current-clamp experiments in which the same electrode is used to stimulate and record from a neuron are biased. This bias can however be compensated using Active Electrode Compensation (Brette et. al, 2008; Badel et al. 2009).
 
-**ADD FIGURE HERE**
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/aec_schematic.png)
 
 Figure: schematic representation of Active Electrode Compensation (AEC). The injected current is passed through the electrode filter (Ke). The resulting signal (Ve) approximate the time-dependent voltage-drop through the electrode and has to be subtracted from the recorded voltage (Vrec) to recover the membrane potential. Further details about AEC can be found in the original manuscript.
 
-To perform Active Electrode Compensation using the methods described in the manuscript (see Figure above), create a new object myAEC of the class AEC_Badel. Later, this object will be assigned to the experiment myExp and will be used to compensate for the electrode bias.
+To perform Active Electrode Compensation using the methods described in the manuscript (see Figure above), create a new object myAEC of the class AEC_Badel. Later, this object will be assigned to the experiment _myExp_ and will be used to compensate for the electrode bias.
 
     from AEC_Badel import *
     myAEC = AEC_Badel(myExp.dt)
 
-The variable myExp.dt is the inverse of the experimental sampling frequency.
+The variable _myExp.dt_ is the inverse of the experimental sampling frequency.
 
 ### 1. Define parameters
 
@@ -17,7 +17,7 @@ According to Equation 11 (Pozzorini et al. 2015), the optimal linear filter is e
 
     myAEC.K_opt.setMetaParameters(length=150.0, binsize_lb=myExp.dt, binsize_ub=2.0, slope=30.0, clamp_period=1.0)
 
-The parameter length defines, in ms, the total duration of the filter. The width of the rectangular basis functions increases from binsize_lb to binsize_ub, also in ms. The parameter slope determines the speed at which the width increases. During the first clamp_period ms, the width of the basis functions is artificially clamped to binsize_lb.
+The parameter length defines, in ms, the total duration of the filter. The width of the rectangular basis functions increases from _binsize_lb_ to _binsize_ub_, also in ms. The parameter slope determines the speed at which the width increases. During the first _clamp_period_ ms, the width of the basis functions is artificially clamped to _binsize_lb_.
 
 In order to estimate the electrode filter, the tail of the optimal linear filter is fitted with a single exponential function (see Equation 14 of Pozzorini et al. 2015). To specify, in ms, the region of the optimal linear filter to which the exponential fit is performed, use the following command:
 
