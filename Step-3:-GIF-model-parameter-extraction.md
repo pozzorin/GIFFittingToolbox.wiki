@@ -73,4 +73,4 @@ The function returns 5 arrays:
 * V_t: voltage threshold (in mV)
 * S: spike times (in ms)
 
-In the last step, _myGIF_ model will be used to predict the spiking activity in the test dataset of _myExp_.
+In the [last step](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-4:-Performance-evaluation), _myGIF_ model will be used to predict the spiking activity in the test dataset of _myExp_.
