@@ -1,6 +1,6 @@
 In this step, the experimental data will be used to fit a Generalized Integrate-and-Fire (GIF) model equipped with a spike-triggered current and a spike-triggered movement of the firing threshold (see Figure).
 
-ADD FIG HERE
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/gif.png)
 
 Figure: schematic representation of the Generalize Integrate-and-Fire (GIF) model. The input current is first passed through the membrane filter and then transformed into a spiking probability (lambda) by the escape-rate nonlinearity. Spikes are produced stochastically and triggers both an adaptation current and a threshold movement. V: membrane potential. VT firing threshold. Further details on the GIF model can be found in the original manuscript.
 
@@ -53,6 +53,8 @@ To print (on the terminal) the GIF model parameters and to plot the GIF model fi
 
     myGIF.printParameters()
     myGIF.plotParameters()   
+
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/gif_filters.png)
 
 To save and reload the GIF model use the following functions:
 
