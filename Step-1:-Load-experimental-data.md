@@ -85,4 +85,4 @@ The experimental data have been loaded and can be visualized using these functio
 
 The responses to multiple frozen-noise injections are plotted on top of each others (middle). Since spikes have not yet been detected, the bottom panel is empty.
 
-In the [next step](https://github.com/pozzorin/GIFFittingToolbox/wiki/Perform-Active-Electrode-Compensation-(data-preprocessing)), the data will be preprocessed using Active Electrode Compensation.
+In the [next step](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-2:-Perform-Active-Electrode-Compensation), the data will be preprocessed using Active Electrode Compensation.
