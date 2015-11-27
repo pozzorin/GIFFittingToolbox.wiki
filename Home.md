@@ -30,7 +30,7 @@ To write a new script, follow this simple 4-step procedure:
 * [Step 1: Load experimental data](https://github.com/pozzorin/GIFFittingToolbox/wiki/Load-experimental-data)
 * [Step 2: Perform Active Electrode Compensation (data preprocessing)](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-2:-Perform-Active-Electrode-Compensation)
 * [Step 3: Fit a GIF model to the data](https://github.com/pozzorin/GIFFittingToolbox/wiki/Perform-Active-Electrode-Compensation-(data-preprocessing))
-* Step 4: Evaluate the GIF model performance
+* [Step 4: Evaluate the GIF model performance](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-4:-Performance-evaluation)
  
 
 The mathematical details of the computational methods implemented in the code are provided in the [original manuscript](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004275) (Pozzorini et al. 2015). 
