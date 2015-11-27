@@ -46,9 +46,13 @@ To plot the optimal linear filter and the exponential function fitted on its tai
 
     myAEC.plotKopt()
 
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/kopt.png)
+
 To plot the electrode filter used to compensate the voltage recordings, use the following command:
 
     myAEC.plotKe()
+
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/ke.png)
 
 The red line shows the average filter. Gray lines indicate the results from individual repetitions.
 
@@ -58,8 +62,12 @@ By plotting the training set once again, it is now possible to visualize the res
 
     myExp.plotTrainingSet()
 
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/trset_aec.png)
+
 By plotting the test set it is now possible to visualize the voltage traces after AEC (middle, black) , as well as a raster plot of the spiking responses to different frozen-noise current injections (bottom, black raster).
 
     myExp.plotTestSet()
+
+![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/teset_aec.png)
 
 At this stage, data have been successfully preprocessed. In the next step, this data will be used to fit a Generalized Integrate-and-Fire model.
