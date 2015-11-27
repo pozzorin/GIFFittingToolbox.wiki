@@ -29,6 +29,6 @@ To write a new script, follow this simple 4-step procedure:
 * [Step 4: Evaluate the GIF model performance](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-4:-Performance-evaluation)
  
 
-The mathematical details of the computational methods implemented in the code are provided in the [original manuscript](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004275) (Pozzorini et al. 2015). 
+The mathematical details of the computational methods implemented in the code are provided in the [original manuscript](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004275). 
 
 For questions or remarks, write to: christian.pozzorini@epfl.ch.
