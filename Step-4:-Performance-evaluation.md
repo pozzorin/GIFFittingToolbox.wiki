@@ -20,4 +20,4 @@ For that, use the following function:
 
 The parameter delta defines (in ms) the size of a rectangular sliding window used to compute the experimental and the predicted PSTH (see Figure, bottom panel).
 
-Go back to the[homepage](https://github.com/pozzorin/GIFFittingToolbox/wiki)!
+Go back to the [homepage](https://github.com/pozzorin/GIFFittingToolbox/wiki)!
