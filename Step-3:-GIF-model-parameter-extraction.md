@@ -33,6 +33,15 @@ The parameter _length_ (in ms) defines the total duration of the filter. The par
 
 For linearly spaced rectangular basis functions use the class _Filter_Rect_LinSpaced_. For arbitrarily spaced rectangular basis functions use the class _Filter_Rect_ArbitrarilySpaced_. To define a new set of basis functions, write a new class which inherits from Filter.
 
+It is also possible to express the spike-triggered current and the spike-triggered movement of the firing threshold as a linear combination of exponential functions with given timescales. To do that use the following code:
+
+    myGIF_exp.eta = Filter_Exps()
+    myGIF_exp.eta.setFilter_Timescales([1.0, 5.0, 30.0, 70.0, 100.0, 500.0])
+ 
+    myGIF_exp.gamma = Filter_Exps()
+    myGIF_exp.gamma.setFilter_Timescales([1.0, 5.0, 30.0, 70.0, 100.0, 500.0])`
+
+
 ### 4. Fit the experimental data in myExp using the object myGIF
 
 To fit the GIF model myGIF to the experimental data in myExp use the following command: 
