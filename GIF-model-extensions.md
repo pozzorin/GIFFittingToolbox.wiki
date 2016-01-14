@@ -14,6 +14,6 @@ In this paper the GIF model introduced in our previous publication (Pozzorini et
 
 The nonlinear coupling between membrane potential and firing threshold can be expressed either as:
 
-1. A linear combination of rectangular basis functions (iGIF_NP model, where NP stands for non-parametric)
+2a. A linear combination of rectangular basis functions (iGIF_NP model, where NP stands for non-parametric)
 
-2. A smooth linear rectifier accounting for fast Na-channel inactivation (iGIF_Na, where Na stands for Na-channels)
+2b. A smooth linear rectifier accounting for fast Na-channel inactivation (iGIF_Na, where Na stands for Na-channels)
