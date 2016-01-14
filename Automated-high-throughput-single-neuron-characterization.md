@@ -9,7 +9,7 @@ PLOS Computational Biology 2015
 
 
 
-Download the Python code from the _./src_ directory as well as the current-clamp recordings (acquired by O. Hagens) from an L5 Pyr neuron of the mouse somatosensory cortex. The data are stored in the _./data/gif_test_ have been collected according to the following experimental protocol (further details on the experimental methods can be found in the original manuscript).
+Download the Python code from the _./src_ directory as well as the current-clamp recordings (acquired by O. Hagens) from an L5 Pyr neuron of the mouse somatosensory cortex. The data are stored in the folder _./data/gif_test_ have been collected according to the following experimental protocol (further details on the experimental methods can be found in the original manuscript).
 
 ![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/exp_protocol.png)
 
