@@ -8,7 +8,7 @@ PLOS Computational Biology 2015
 
 ****
 
-** Enhanced sensitivity to rapid input fluctuations by nonlinear threshold dynamics in neocortical pyramidal neurons**
+**Enhanced sensitivity to rapid input fluctuations by nonlinear threshold dynamics in neocortical pyramidal neurons**
 
 _S. Mensi, O. Hagens, W. Gerstner and C. Pozzorini_
 
