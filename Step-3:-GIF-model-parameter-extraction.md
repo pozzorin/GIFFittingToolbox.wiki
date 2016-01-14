@@ -35,6 +35,8 @@ For linearly spaced rectangular basis functions use the class _Filter_Rect_LinSp
 
 It is also possible to express the spike-triggered current and the spike-triggered movement of the firing threshold as a linear combination of exponential functions with given timescales. To do that use the following code:
 
+    from Filter_Exps import *
+
     myGIF_exp.eta = Filter_Exps()
     myGIF_exp.eta.setFilter_Timescales([1.0, 5.0, 30.0, 70.0, 100.0, 500.0])
  
