@@ -8,7 +8,7 @@ PLOS Computational Biology 2015
 
 In paper introduces an experimental protocol and a set of computational tools to characterize the electrophysiological properties of neurons by fitting a Generalized Integrate-and-Fire (GIF) model to intracellular recordings.
 
-Instructions on how to use the code can be found .
+Instructions on how to use the code can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/Automated-high-throughput-single-neuron-characterization).
 
 ****
 
