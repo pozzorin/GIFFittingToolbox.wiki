@@ -20,7 +20,7 @@ PLOS Computational Biology 2016
 
 In this paper, the GIF model and the fitting procedure described in Pozzorini et al. 2015 are extended. A new model, called inactivating Generalized Integrate-and-Fire (iGIF), is introduced that captures the spiking activity of single neurons over an broad range of input statistics.
 
-Instructions on how to fit iGIF models to data can be found here.
+Instructions on how to fit iGIF models to data can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/GIF-model-extensions).
 
 
 
