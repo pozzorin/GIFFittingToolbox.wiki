@@ -43,6 +43,7 @@ It is also possible to express the spike-triggered current and the spike-trigger
     myGIF_exp.gamma = Filter_Exps()
     myGIF_exp.gamma.setFilter_Timescales([1.0, 5.0, 30.0, 70.0, 100.0, 500.0])`
 
+In this particular case both kernels are defined as a sum of 6 exponential functions decaying of 1, 5, 30, 70, 100 and 500 ms, respectively.
 
 ### 4. Fit the experimental data in myExp using the object myGIF
 
