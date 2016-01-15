@@ -6,6 +6,8 @@ _S. Mensi, O. Hagens, W. Gerstner and C. Pozzorini_
 
 PLOS Computational Biology 2016
 
+# Getting started
+
 In this paper, the [GIF model](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-3:-GIF-model-parameter-extraction) introduced in our previous publication (Pozzorini et al. PLOS Comp. Biol. 2015) is extended by:
 
 1. Transforming the spike-triggered current in to a spike-triggered conductance.
