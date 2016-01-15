@@ -19,3 +19,7 @@ The nonlinear coupling between membrane potential and firing threshold can be ex
 2a. A linear combination of rectangular basis functions (iGIF_NP model, where NP stands for non-parametric)
 
 2b. A smooth linear rectifier accounting for fast Na-channel inactivation (iGIF_Na, where Na stands for Na-channels)
+
+These models have now been included in the GIFFittingToolbox introduced in Pozzorini et al. 2015.
+
+More instructions on how to fit these models to data will be posted soon. Stay tuned!
