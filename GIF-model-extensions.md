@@ -14,15 +14,9 @@ In this paper, the [GIF model](https://github.com/pozzorin/GIFFittingToolbox/wik
 
 2. By coupling (nonlinearly and dynamically) the firing threshold to the subthreshold membrane potential.
 
-The nonlinear coupling between membrane potential and firing threshold can be expressed either as:
+The nonlinear coupling between membrane potential and firing threshold can be expressed either as a linear combination of rectangular basis functions (allowing for a non-parametric fit) or as a smooth linear rectifier accounting for fast Na-channel inactivation.
 
-2a. A linear combination of rectangular basis functions (iGIF_NP model, where NP stands for non-parametric)
-
-2b. A smooth linear rectifier accounting for fast Na-channel inactivation (iGIF_Na, where Na stands for Na-channels)
-
-These models have now been included in the GIFFittingToolbox introduced in Pozzorini et al. 2015.
-
-More instructions on how to fit these models to data will be posted soon. Stay tuned!
+These models are now available in the GIFFittingToolbox originally introduced in Pozzorini et al. 2015. More instructions and concrete examples on how to fit these models to intracellular recordigns will be posted soon.
 
 # GIF model extensions currently available in the GIFFittingToolbox
 
@@ -37,5 +31,4 @@ GIF model extended with a dynamic, nonlinear coupling between membrane potential
 iGIF_Na
 
 gGIF
-
 
