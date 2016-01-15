@@ -35,8 +35,16 @@ GIF model extended with a dynamic, nonlinear coupling between membrane potential
 
 ## iGIF_Na
 
+Will come soon.
+
 ## gGIF
+
+Will come soon.
 
 ## giGIF_NP
 
+Will come soon.
+
 ## giGIF_Na
+
+Will come soon.
