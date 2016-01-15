@@ -20,9 +20,13 @@ These models are now available in the GIFFittingToolbox originally introduced in
 
 # GIF model extensions currently available in the GIFFittingToolbox
 
-## GIF
+The GIFFittingToolbox now includes several variants of the Generalized Integrate-and-Fire model:
 
-Generalized Integrate and Fire model introduced in Pozzorini et al. 2015. Spikes are generated stochastically according to the escape rate model; the sub-threshold dynamics of the membrane potential is described by a leaky integrator extended with a spike-triggered conductance; the firing threshold dynamics is given by a baseline and includes spike-triggered movements.
+## GIF (standard model)
+
+Generalized Integrate-and-Fire model introduced in Pozzorini et al. 2015. Spikes are generated stochastically according to the escape rate model; the sub-threshold dynamics of the membrane potential is described by a leaky integrator extended with a spike-triggered conductance; the firing threshold dynamics is given by a baseline and includes spike-triggered movements.
+
+Detailed instructions on how to fit a GIF model to data can be found here. Before moving to the other models, make sure you understand how to fit this model to data.
 
 ## iGIF_NP
 
@@ -31,4 +35,3 @@ GIF model extended with a dynamic, nonlinear coupling between membrane potential
 iGIF_Na
 
 gGIF
-
