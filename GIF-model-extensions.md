@@ -23,3 +23,18 @@ The nonlinear coupling between membrane potential and firing threshold can be ex
 These models have now been included in the GIFFittingToolbox introduced in Pozzorini et al. 2015.
 
 More instructions on how to fit these models to data will be posted soon. Stay tuned!
+
+# GIF model extensions currently available in the GIFFittingToolbox:
+
+## GIF
+
+Generalized Integrate and Fire model introduced in Pozzorini et al. 2015
+
+iGIF_NP: GIF model extended with a dynamic, nonlinear coupling between membrane potential and firing threshold
+
+iGIF_Na
+
+gGIF
+
+
+
