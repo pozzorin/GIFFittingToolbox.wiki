@@ -6,7 +6,7 @@ _S. Mensi, O. Hagens, W. Gerstner and C. Pozzorini_
 
 PLOS Computational Biology 2016
 
-# Getting started
+## Getting started
 
 In this paper, the [GIF model](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-3:-GIF-model-parameter-extraction) introduced in our previous publication (Pozzorini et al. PLOS Comp. Biol. 2015) is extended by:
 
@@ -18,33 +18,33 @@ The nonlinear coupling between membrane potential and firing threshold can be ex
 
 These models are now available in the GIFFittingToolbox originally introduced in Pozzorini et al. 2015. More instructions and concrete examples on how to fit these models to intracellular recordigns will be posted soon.
 
-# GIF model extensions currently available in the GIFFittingToolbox
+## GIF model extensions currently available in the GIFFittingToolbox
 
 The GIFFittingToolbox now includes several variants of the Generalized Integrate-and-Fire model:
 
-## GIF (standard model)
+### GIF (standard model)
 
 Generalized Integrate-and-Fire model introduced in Pozzorini et al. 2015. Spikes are generated stochastically according to the escape rate model; the sub-threshold dynamics of the membrane potential is described by a leaky integrator extended with a spike-triggered conductance; the firing threshold dynamics is given by a baseline and includes spike-triggered movements.
 
 Detailed instructions on how to fit a GIF model to data can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/Automated-high-throughput-single-neuron-characterization). Before moving to the other models, make sure you understand how to fit this model to data.
 
-## iGIF_NP
+### iGIF_NP
 
 GIF model extended with a dynamic, nonlinear coupling between membrane potential and firing threshold.
  This model differs form the iGIF_NP model introduced in Mensi et al. PLOS Comp. Biol. 2016 only because the adaptation is current-based and not conductance based.
 
-## iGIF_Na
+### iGIF_Na
 
 Will come soon.
 
-## gGIF
+### gGIF
 
 Will come soon.
 
-## giGIF_NP
+### giGIF_NP
 
 Will come soon.
 
-## giGIF_Na
+### giGIF_Na
 
 Will come soon.
