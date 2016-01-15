@@ -30,8 +30,13 @@ Detailed instructions on how to fit a GIF model to data can be found here. Befor
 
 ## iGIF_NP
 
-GIF model extended with a dynamic, nonlinear coupling between membrane potential and firing threshold
+GIF model extended with a dynamic, nonlinear coupling between membrane potential and firing threshold.
+ This model differs form the iGIF_NP model introduced in Mensi et al. PLOS Comp. Biol. 2016 only because the adaptation is current-based and not conductance based.
 
-iGIF_Na
+## iGIF_Na
 
-gGIF
+## gGIF
+
+## giGIF_NP
+
+## giGIF_Na
