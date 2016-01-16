@@ -34,6 +34,7 @@ GIF model extended with a dynamic, nonlinear coupling between membrane potential
 
 To create a new model of this type, use the following code:
 
+    from iGIF_NP() import *
     myiGIF_NP = iGIF_NP()
 
 More instructions on how to fit such a model to experimental data can be found here.
