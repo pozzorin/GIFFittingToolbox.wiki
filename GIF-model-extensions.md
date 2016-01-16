@@ -32,6 +32,12 @@ Detailed instructions on how to fit a GIF model to data can be found [here](http
 
 GIF model extended with a dynamic, nonlinear coupling between membrane potential and firing threshold. The nonlinearity linking the firing threshold to the membrane potential is defined as a linear combination of rectangular basis function. This model, and its fitting procedure, allows to extract from data the shape of the nonlinear coupling without a priori assumptions. This model differs form the iGIF_NP model introduced in Mensi et al. PLOS Comp. Biol. 2016 only because spike-dependent adaptation is current-based and not conductance based.
 
+To create a new model of this type, use the following code:
+
+    myiGIF_NP = iGIF_NP()
+
+More instructions on how to fit such a model to experimental data can be found here.
+
 ### iGIF_Na
 
 GIF model extended with a dynamic, nonlinear coupling between membrane potential and firing threshold. The nonlinearity linking the firing threshold to the membrane potential is defined a smooth linear rectifier. This model differs form the iGIF_Na model introduced in Mensi et al. PLOS Comp. Biol. 2016 only because spike-dependent adaptation is current-based and not conductance based.
