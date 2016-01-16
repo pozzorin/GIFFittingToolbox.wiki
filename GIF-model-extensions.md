@@ -18,7 +18,7 @@ The nonlinear coupling between membrane potential and firing threshold can be ex
 
 These models are now available in the GIFFittingToolbox, which was originally introduced in Pozzorini et al. 2015. More instructions and concrete examples on how to fit these models to intracellular recordings will be posted soon.
 
-## GIF model extensions currently available in the GIFFittingToolbox
+## GIF models currently available in the Toolbox
 
 The GIFFittingToolbox now includes several variants of the Generalized Integrate-and-Fire model:
 
