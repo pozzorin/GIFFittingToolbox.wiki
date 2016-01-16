@@ -43,8 +43,7 @@ In order to fit the iGIF_NP model to a set of experimental data previously loade
 
     myiGIF_NP.fit(experiment, theta_inf_nbbins=8, theta_tau_all=np.array([2.0, 6.0, 10.0]), DT_beforeSpike=5.0)
 
-where experiment is an instance of the class Experiment containing the experimental data to be fitted; theta_if_nbbins specifies the number of rectangular functions used to define the nonlinear function coupling threshold and membrane potential; theta_tau_all is a numpy array specifying the timescales (in ms) of the threshold-voltage coupling
-
+where _experiment_ is an instance of the class _Experiment_ containing the experimental data to be fitted; theta_if_nbbins specifies the number of rectangular functions used to define the nonlinear function coupling the firing threshold to the membrane potential; _theta_tau_all_ is a numpy array specifying the time scales (in ms) of the threshold-voltage coupling that will be systematically explored during the fit.
 
 ### iGIF_Na
 
