@@ -16,7 +16,9 @@ In this paper, the [GIF model](https://github.com/pozzorin/GIFFittingToolbox/wik
 
 The nonlinear coupling between membrane potential and firing threshold can be expressed either as a linear combination of rectangular basis functions (allowing for a non-parametric fit) or as a smooth linear rectifier accounting for fast Na-channel inactivation.
 
-These models are now available in the GIFFittingToolbox, which was originally introduced in Pozzorini et al. 2015. Detailed instructions on how to fit a GIF model to data can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/Automated-high-throughput-single-neuron-characterization). Before using the extended models, make sure you understand how to fit the GIF model to data.
+These models are now available in the GIFFittingToolbox, which was originally introduced in Pozzorini et al. 2015. 
+
+Detailed instructions on how to fit a GIF model to data can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/Automated-high-throughput-single-neuron-characterization). Before using the extended models, make sure you understand how to fit the GIF model to data.
 
 ## GIF models currently available in the Toolbox
 
