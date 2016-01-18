@@ -16,7 +16,7 @@ In this paper, the [GIF model](https://github.com/pozzorin/GIFFittingToolbox/wik
 
 The nonlinear coupling between membrane potential and firing threshold can be expressed either as a linear combination of rectangular basis functions (allowing for a non-parametric fit) or as a smooth linear rectifier accounting for fast Na-channel inactivation.
 
-These models are now available in the GIFFittingToolbox, which was originally introduced in Pozzorini et al. 2015. More instructions and concrete examples on how to fit these models to intracellular recordings will be posted soon.
+These models are now available in the GIFFittingToolbox, which was originally introduced in Pozzorini et al. 2015. Detailed instructions on how to fit a GIF model to data can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/Automated-high-throughput-single-neuron-characterization). Before using the extended models, make sure you understand how to fit the GIF model to data.
 
 ## GIF models currently available in the Toolbox
 
@@ -25,8 +25,6 @@ The GIFFittingToolbox now includes several variants of the Generalized Integrate
 ### GIF (standard model)
 
 Generalized Integrate-and-Fire model introduced in Pozzorini et al. 2015. Spikes are generated stochastically according to the escape rate model; the sub-threshold dynamics of the membrane potential is described by a leaky integrator extended with a spike-triggered conductance; the firing threshold dynamics is given by a baseline and includes spike-triggered movements.
-
-Detailed instructions on how to fit a GIF model to data can be found [here](https://github.com/pozzorin/GIFFittingToolbox/wiki/Automated-high-throughput-single-neuron-characterization). Before using the other models, make sure you understand how to fit this model to data.
 
 ### iGIF_NP
 
