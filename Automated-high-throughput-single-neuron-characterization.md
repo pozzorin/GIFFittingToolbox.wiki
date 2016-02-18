@@ -13,7 +13,7 @@ Download the Python code from the _./src_ directory as well as the current-clamp
 
 ![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/exp_protocol.png)
 
-The folder _./src/examples_ contains several .py files. The file _Main_TestGIF.py_ explains how the code can be used to fit a GIF model to the experimental data in_./data/gif_test_. To run the code, open a terminal and type:
+The folder _./src/examples_ contains several .py files. The file _Main_TestGIF.py_ explains how the code can be used to fit a GIF model to the experimental data in _./data/gif_test_. To run the code, open a terminal and type:
 
     python Main_TestGIF.py
 
