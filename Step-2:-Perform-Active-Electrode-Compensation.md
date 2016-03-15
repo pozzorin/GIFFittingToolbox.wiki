@@ -1,4 +1,4 @@
-Current-clamp experiments in which the same electrode is used to stimulate and record from a neuron are biased. This bias can however be compensated using Active Electrode Compensation (Brette et. al, 2008; Badel et al. 2009).
+Current-clamp experiments in which the same electrode is used to stimulate and record from a neuron are biased. This bias can however be compensated using Active Electrode Compensation (Brette et. al, 2008; Badel et al. 2009). Instructions on how to skip this step are provided at the bottom of this page.
 
 ![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/aec_schematic.png)
 
