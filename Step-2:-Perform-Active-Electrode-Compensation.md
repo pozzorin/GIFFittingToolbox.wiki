@@ -76,9 +76,9 @@ At this stage, data have been successfully preprocessed. In the [next step](http
 
 To not perform Active Electrode Compensation just use the class AEC_Dummy instead of AEC_Badel:
 
+    from AEC_Badel import *
     myAEC_Dummy = AEC_Dummy()
     myExp.setAEC(myAEC_Dummy)  
     myExp.performAEC()  
-
 
 
