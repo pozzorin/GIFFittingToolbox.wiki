@@ -71,3 +71,14 @@ By plotting the test set it is now possible to visualize the voltage traces afte
 ![](https://github.com/pozzorin/GIFFittingToolbox/blob/master/wikifigs/teset_aec.png)
 
 At this stage, data have been successfully preprocessed. In the [next step](https://github.com/pozzorin/GIFFittingToolbox/wiki/Step-3:-GIF-model-parameter-extraction), this data will be used to fit a Generalized Integrate-and-Fire model.
+
+### Don't need AEC?
+
+To not perform Active Electrode Compensation just use the class AEC_Dummy instead of AEC_Badel:
+
+    myAEC_Dummy = AEC_Dummy()
+    myExp.setAEC(myAEC_Dummy)  
+    myExp.performAEC()  
+
+
+
